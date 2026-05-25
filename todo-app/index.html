@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title>
+    Advanced To-Do App
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="css/style.css">
+
+</head>
+
+<body>
+
+  <main class="app">
+
+    <section class="todo-container">
+
+      <h1>
+        Task Manager
+      </h1>
+
+      <!-- INPUT -->
+
+      <form
+        id="todo-form"
+        class="todo-form">
+
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Add a new task..."
+          autocomplete="off"
+          required>
+
+        <button type="submit">
+
+          Add
+
+        </button>
+
+      </form>
+
+
+      <!-- FILTERS -->
+
+      <div class="filters">
+
+        <button
+          class="filter-btn active"
+          data-filter="all">
+
+          All
+
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="active">
+
+          Active
+
+        </button>
+
+        <button
+          class="filter-btn"
+          data-filter="completed">
+
+          Completed
+
+        </button>
+
+      </div>
+
+
+      <!-- TASK LIST -->
+
+      <ul
+        id="todo-list"
+        class="todo-list">
+
+      </ul>
+
+
+      <!-- FOOTER -->
+
+      <div class="todo-footer">
+
+        <span id="task-count">
+
+          0 tasks
+
+        </span>
+
+        <button
+          id="clear-completed">
+
+          Clear Completed
+
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>
